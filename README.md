@@ -28,6 +28,29 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
 
 ---
 
+## 💼 Experience & Education
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏢 Experience</h4>
+      <ul>
+        <li><strong>Fullstack Developer — PT. BNI Sekuritas</strong><br /><sub>Building production web apps, microfrontends (React, Next.js, TypeScript), Spring Boot services, and RPA automation for CRM workflows.</sub></li>
+        <li><strong>3× Software / Web Internships</strong><br /><sub>Delivered production-ready frontend, GIS, and fullstack features across cross-functional Agile teams.</sub></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 Education &amp; Community</h4>
+      <ul>
+        <li><strong>B.Sc. in Computer Science — IPB University</strong><br /><sub>Focused on software engineering, web &amp; geospatial information systems (GIS).</sub></li>
+        <li><strong>Ilkomunity &amp; KKNT PORORO</strong><br /><sub>Built IPB Computer Science community hub and Temboro Village KKNT documentation platform.</sub></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🎯 Featured Projects
 
 ### 🗺️ GIS & Geospatial Systems
@@ -40,7 +63,7 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <p>
         <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>GIS</code>
       </p>
-      <p>🔗 <a href="https://porto.gusendra.id">View on Portfolio</a></p>
+      <p>🔗 <a href="https://porto.gusendra.id/#portfolio">View Case Study</a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🌾 INA Agro</h4>
@@ -58,7 +81,7 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <p>
         <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>GIS</code>
       </p>
-      <p>🔗 <a href="https://porto.gusendra.id">View on Portfolio</a></p>
+      <p>🔗 <a href="https://porto.gusendra.id/#portfolio">View Case Study</a></p>
     </td>
     <td width="50%" valign="top">
       <h4>🦐 FeedGO! <small>(UI/UX Design)</small></h4>
@@ -66,7 +89,7 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <p>
         <code>Figma</code> <code>Design System</code> <code>UI/UX</code>
       </p>
-      <p>🎨 <a href="https://porto.gusendra.id">View on Portfolio</a></p>
+      <p>🎨 <a href="https://porto.gusendra.id/#portfolio">View Case Study</a></p>
     </td>
   </tr>
 </table>
@@ -107,7 +130,7 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <p>
         <code>PHP</code> <code>MySQL</code> <code>Open Source</code>
       </p>
-      <p>🔗 <a href="https://porto.gusendra.id">View on Portfolio</a></p>
+      <p>🔗 <a href="https://porto.gusendra.id/#portfolio">View Case Study</a></p>
     </td>
   </tr>
   <tr>
@@ -139,6 +162,7 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
       <img src="https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
+      <img src="https://img.shields.io/badge/Microfrontends-2563EB?style=for-the-badge&logo=webpack&logoColor=white" alt="Microfrontends" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -150,6 +174,8 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
       <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" />
+      <img src="https://img.shields.io/badge/RPA_Automation-0F172A?style=for-the-badge&logo=robotframework&logoColor=white" alt="RPA Automation" />
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
@@ -173,18 +199,34 @@ I'm a **Fullstack Developer** and **Computer Science graduate from IPB Universit
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abrumz&theme=tokyonight" alt="GitHub Profile Details" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abrumz&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abrumz&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abrumz&theme=tokyonight" alt="GitHub Profile Details" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abrumz&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abrumz&theme=tokyonight" alt="Repos Per Language" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abrumz&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abrumz&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abrumz&theme=tokyonight" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abrumz&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abrumz&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abrumz&theme=tokyonight" alt="Repos Per Language" />
+  </picture>
 </div>
 
 <div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=Abrumz&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=1A1B27&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=2563EB)](https://git.io/streak-stats)
-
+  <a href="https://git.io/streak-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Abrumz&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=1A1B27&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=2563EB" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Abrumz&theme=default&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=2563EB" />
+      <img src="https://streak-stats.demolab.com?user=Abrumz&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=1A1B27&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=2563EB" alt="GitHub Streak" />
+    </picture>
+  </a>
 </div>
 
 <div align="center">
